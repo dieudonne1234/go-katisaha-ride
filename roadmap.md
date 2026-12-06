@@ -7,3 +7,4 @@
 - [x] Test matching safeguards and verify a real request in the app (no future departures available).
 - [x] Add clear loading, empty, error and retry states to search, seats, booking and tickets.
 - [ ] Connect passenger screens to the external REST API — blocked on its base URL and documentation.
+- [x] Review and correct the three-language wording and deliver an updated review document.

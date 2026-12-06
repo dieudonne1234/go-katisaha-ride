@@ -3,7 +3,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   "Staff area": {
     en: "Staff area",
     rw: "Ahagenewe abakozi",
-    fr: "Espace personnel",
+    fr: "Espace du personnel",
   },
   "Your account is not linked to a bus agency. Ask your agency administrator for access.": {
     en: "Your account is not linked to a bus agency. Ask your agency administrator for access.",
@@ -12,7 +12,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "Sign in with your agency staff account to open the dashboard.": {
     en: "Sign in with your agency staff account to open the dashboard.",
-    rw: "Injira ukoresheje konti y'umukozi w'ikigo cyawe.",
+    rw: "Injira ukoresheje konti y'umukozi w'ikigo cyawe kugira ngo ufungure aho ucungira amakuru.",
     fr: "Connectez-vous avec votre compte du personnel pour ouvrir le tableau de bord.",
   },
   "Sign in": {
@@ -32,12 +32,12 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   dashboard: {
     en: "dashboard",
-    rw: "Ubuyobozi",
+    rw: "Ahacungirwa amakuru",
     fr: "Tableau de bord",
   },
   "Manage bookings, verify boarding tickets and track revenue.": {
     en: "Manage bookings, verify boarding tickets and track revenue.",
-    rw: "Cunga amatike, genzura amatike yo kwinjira muri bisi kandi ukurikirane amafaranga yinjiye.",
+    rw: "Cunga amatike yafashwe, genzura amatike yo kwinjira muri bisi kandi ukurikirane amafaranga yinjiye.",
     fr: "Gérez les réservations, vérifiez les billets et suivez les recettes.",
   },
   All: {
@@ -106,9 +106,9 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
     fr: "Autorisations",
   },
   "Search ref, passenger or phone": {
-    en: "Search ref, passenger or phone",
-    rw: "Shakisha nimero y'itike, umugenzi cyangwa telefoni",
-    fr: "Rechercher référence, passager ou téléphone",
+    en: "Search by booking reference, passenger name or phone number",
+    rw: "Shakisha ukoresheje nimero y'itike yafashwe, izina ry'umugenzi cyangwa nimero ya telefoni",
+    fr: "Rechercher par référence de réservation, nom du passager ou numéro de téléphone",
   },
   "No bookings match this filter.": {
     en: "No bookings match this filter.",
@@ -131,9 +131,9 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
     fr: "Remboursé",
   },
   Net: {
-    en: "Net",
+    en: "Net revenue",
     rw: "Amafaranga asigaye",
-    fr: "Net",
+    fr: "Recettes nettes",
   },
   "By payment method": {
     en: "By payment method",
@@ -148,7 +148,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   "Top routes": {
     en: "Top routes",
     rw: "Inzira zikoreshwa cyane",
-    fr: "Lignes principales",
+    fr: "Lignes les plus fréquentées",
   },
   "No confirmed bookings yet.": {
     en: "No confirmed bookings yet.",
@@ -167,8 +167,8 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "Ticket marked as boarded.": {
     en: "Ticket marked as boarded.",
-    rw: "Itike yemejwe ko umugenzi yinjiye muri bisi.",
-    fr: "Billet marqué comme embarqué.",
+    rw: "Byemejwe ko umugenzi ufite iyi tike yinjiye muri bisi.",
+    fr: "Embarquement du passager confirmé.",
   },
   "Verify a boarding ticket": {
     en: "Verify a boarding ticket",
@@ -206,9 +206,9 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
     fr: "Enregistrement…",
   },
   "Mark as boarded": {
-    en: "Mark as boarded",
-    rw: "Emeza ko yinjiye muri bisi",
-    fr: "Marquer comme embarqué",
+    en: "Confirm boarding",
+    rw: "Emeza ko umugenzi yinjiye muri bisi",
+    fr: "Confirmer l’embarquement",
   },
   "This ticket cannot be used for boarding.": {
     en: "This ticket cannot be used for boarding.",
@@ -234,7 +234,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   "Search staff by name or email": {
     en: "Search staff by name or email",
     rw: "Shakisha umukozi ukoresheje izina cyangwa imeri",
-    fr: "Rechercher un membre par nom ou e-mail",
+    fr: "Rechercher un membre du personnel par nom ou e-mail",
   },
   "Unnamed user": {
     en: "Unnamed user",
@@ -273,12 +273,12 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "Remove super admin": {
     en: "Remove super admin",
-    rw: "Kuraho ubuyobozi bukuru",
+    rw: "Kuraho uburenganzira bw'umuyobozi mukuru",
     fr: "Retirer le rôle de super administrateur",
   },
   "Make super admin": {
     en: "Make super admin",
-    rw: "Gira umuyobozi mukuru",
+    rw: "Mugire umuyobozi mukuru",
     fr: "Nommer super administrateur",
   },
   "No accounts found.": {
@@ -312,9 +312,9 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
     fr: "Choisissez d’abord une agence",
   },
   "Bus number and plate are required": {
-    en: "Bus number and plate are required",
-    rw: "Nimero ya bisi na pulake birakenewe",
-    fr: "Le numéro du bus et la plaque sont requis",
+    en: "Bus number and registration plate are required",
+    rw: "Nimero ya bisi na nimero ya pulake birakenewe",
+    fr: "Le numéro du bus et la plaque d’immatriculation sont obligatoires",
   },
   "Add a bus": {
     en: "Add a bus",
@@ -327,9 +327,9 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
     fr: "Numéro du bus",
   },
   Plate: {
-    en: "Plate",
-    rw: "Pulake",
-    fr: "Plaque",
+    en: "Registration plate",
+    rw: "Nimero ya pulake",
+    fr: "Plaque d’immatriculation",
   },
   Type: {
     en: "Type",
@@ -343,8 +343,8 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   Executive: {
     en: "Executive",
-    rw: "Yisumbuye",
-    fr: "Exécutif",
+    rw: "Bisi y’icyiciro cyo hejuru",
+    fr: "Grand confort",
   },
   Coaster: {
     en: "Coaster",
@@ -363,7 +363,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "No buses registered yet.": {
     en: "No buses registered yet.",
-    rw: "Nta bisi irandikwa.",
+    rw: "Nta bisi irandikwa kugeza ubu.",
     fr: "Aucun bus enregistré pour l’instant.",
   },
   Active: {
@@ -423,7 +423,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "Duration (min)": {
     en: "Duration (min)",
-    rw: "Igihe (iminota)",
+    rw: "Igihe urugendo rumara (iminota)",
     fr: "Durée (min)",
   },
   "Add route": {
@@ -433,8 +433,8 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   Paused: {
     en: "Paused",
-    rw: "Yahagaritswe",
-    fr: "Suspendu",
+    rw: "Ntikoreshwa by’agateganyo",
+    fr: "En pause",
   },
   Pause: {
     en: "Pause",
@@ -448,7 +448,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "No routes yet.": {
     en: "No routes yet.",
-    rw: "Nta nzira irashyirwaho.",
+    rw: "Nta nzira irashyirwaho kugeza ubu.",
     fr: "Aucune ligne pour l’instant.",
   },
   "Pick a bus and a route": {
@@ -527,8 +527,8 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
     fr: "Aucune donnée à exporter",
   },
   "Booking ref": {
-    en: "Booking ref",
-    rw: "Nimero y'itike",
+    en: "Booking reference",
+    rw: "Nimero y'itike yafashwe",
     fr: "Référence de réservation",
   },
   Status: {
@@ -607,14 +607,14 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
     fr: "Ajouter une agence",
   },
   "No phone": {
-    en: "No phone",
-    rw: "Nta telefoni",
-    fr: "Aucun téléphone",
+    en: "No phone number",
+    rw: "Nta nimero ya telefoni",
+    fr: "Aucun numéro de téléphone",
   },
   "No email": {
-    en: "No email",
-    rw: "Nta imeri",
-    fr: "Aucun e-mail",
+    en: "No email address",
+    rw: "Nta aderesi ya imeri",
+    fr: "Aucune adresse e-mail",
   },
   Hidden: {
     en: "Hidden",
@@ -667,7 +667,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
     fr: "Choisissez vos gares et la date du voyage pour voir les départs disponibles.",
   },
   Pax: {
-    en: "Pax",
+    en: "Passengers",
     rw: "Abagenzi",
     fr: "Passagers",
   },
@@ -678,17 +678,17 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "Loading stations…": {
     en: "Loading stations…",
-    rw: "Turimo gufungura gare…",
+    rw: "Turimo kuzana amakuru ya gare…",
     fr: "Chargement des gares…",
   },
   "Stations could not be loaded. Check your connection and try again.": {
     en: "Stations could not be loaded. Check your connection and try again.",
-    rw: "Gare ntizashoboye gufunguka. Reba murandasi wongere ugerageze.",
+    rw: "Amakuru ya gare ntiyashoboye kuboneka. Reba ko ufite murandasi wongere ugerageze.",
     fr: "Impossible de charger les gares. Vérifiez votre connexion et réessayez.",
   },
   "No stations are available yet.": {
     en: "No stations are available yet.",
-    rw: "Nta gare ziraboneka.",
+    rw: "Nta gare ziboneka kugeza ubu.",
     fr: "Aucune gare disponible pour l’instant.",
   },
   Filters: {
@@ -727,14 +727,14 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
     fr: "Trier : heure d’arrivée",
   },
   "Sort: lowest price": {
-    en: "Sort: lowest price",
-    rw: "Kurikiranya: igiciro gito",
+    en: "Sort: lowest price first",
+    rw: "Kurikiranya: uhereye ku giciro gito",
     fr: "Trier : prix croissant",
   },
   "Sort: most seats free": {
-    en: "Sort: most seats free",
-    rw: "Kurikiranya: intebe nyinshi zihari",
-    fr: "Trier : sièges disponibles",
+    en: "Sort: most available seats first",
+    rw: "Kurikiranya: uhereye ku ntebe nyinshi zihari",
+    fr: "Trier : le plus de sièges disponibles",
   },
   "Searching available departures…": {
     en: "Searching available departures…",
@@ -743,7 +743,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "We couldn't load departures. Check your connection and try again.": {
     en: "We couldn't load departures. Check your connection and try again.",
-    rw: "Ingendo ntizashoboye gufunguka. Reba murandasi wongere ugerageze.",
+    rw: "Amakuru y’ingendo ntiyashoboye kuboneka. Reba ko ufite murandasi wongere ugerageze.",
     fr: "Impossible de charger les départs. Vérifiez votre connexion et réessayez.",
   },
   "No buses found": {
@@ -753,7 +753,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "There are no departures matching these filters. Try another date, another corridor, or clear the filters.":
     {
-      en: "There are no departures matching these filters. Try another date, another corridor, or clear the filters.",
+      en: "No departures match these filters. Try another date or route, or clear the filters.",
       rw: "Nta ngendo zihuye n'aya mahitamo. Gerageza indi tariki, indi nzira cyangwa ukureho amahitamo.",
       fr: "Aucun départ ne correspond à ces filtres. Essayez une autre date, une autre ligne ou effacez les filtres.",
     },
@@ -804,7 +804,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "Loading your trip…": {
     en: "Loading your trip…",
-    rw: "Turimo gufungura urugendo rwawe…",
+    rw: "Turimo kuzana amakuru y’urugendo rwawe…",
     fr: "Chargement de votre trajet…",
   },
   "Trip unavailable": {
@@ -814,12 +814,12 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "This trip no longer exists or could not be loaded.": {
     en: "This trip no longer exists or could not be loaded.",
-    rw: "Uru rugendo ntirukibaho cyangwa ntirwashoboye gufunguka.",
+    rw: "Uru rugendo ntirukiboneka cyangwa amakuru yarwo ntiyashoboye kuboneka.",
     fr: "Ce trajet n’existe plus ou n’a pas pu être chargé.",
   },
   "Check your connection or select a different departure.": {
     en: "Check your connection or select a different departure.",
-    rw: "Reba murandasi cyangwa uhitemo urundi rugendo.",
+    rw: "Reba ko ufite murandasi cyangwa uhitemo urundi rugendo.",
     fr: "Vérifiez votre connexion ou choisissez un autre départ.",
   },
   "Back to home": {
@@ -864,8 +864,8 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "The seat map could not be loaded. Your passenger details have been kept.": {
     en: "The seat map could not be loaded. Your passenger details have been kept.",
-    rw: "Imiterere y'intebe ntiyashoboye gufunguka. Amakuru y'umugenzi yabitswe.",
-    fr: "Impossible de charger le plan des sièges. Vos informations ont été conservées.",
+    rw: "Imiterere y'intebe ntiyashoboye kuboneka. Amakuru y'umugenzi wanditse yagumishijwe.",
+    fr: "Impossible de charger le plan des sièges. Les informations du passager que vous avez saisies ont été conservées.",
   },
   "No seat layout is available for this bus.": {
     en: "No seat layout is available for this bus.",
@@ -929,28 +929,28 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "Continue to payment": {
     en: "Continue to payment",
-    rw: "Komeza wishyure",
-    fr: "Continuer vers le paiement",
+    rw: "Komeza ujye kwishyura",
+    fr: "Passer au paiement",
   },
   "We could not reserve your seats. Your passenger details have been kept; check availability and select your seats again.":
     {
       en: "We could not reserve your seats. Your passenger details have been kept; check availability and select your seats again.",
-      rw: "Intebe zawe ntizashoboye gufatwa. Amakuru yawe yabitswe; reba intebe zihari wongere uzihitemo.",
+      rw: "Intebe zawe ntizashoboye gufatwa. Amakuru wanditse yagumishijwe; reba intebe zihari wongere uzihitemo.",
       fr: "Impossible de réserver vos sièges. Vos informations ont été conservées ; vérifiez les disponibilités et choisissez à nouveau vos sièges.",
     },
   "Enter the passenger name and phone number to continue.": {
     en: "Enter the passenger name and phone number to continue.",
-    rw: "Andika amazina na nimero ya telefoni by'umugenzi kugira ngo ukomeze.",
+    rw: "Andika amazina y'umugenzi na nimero ye ya telefoni kugira ngo ukomeze.",
     fr: "Saisissez le nom et le numéro de téléphone du passager pour continuer.",
   },
   "Loading other departures…": {
     en: "Loading other departures…",
-    rw: "Turimo gufungura izindi ngendo…",
+    rw: "Turimo kuzana amakuru y’izindi ngendo…",
     fr: "Chargement des autres départs…",
   },
   "Other departures could not be loaded.": {
     en: "Other departures could not be loaded.",
-    rw: "Izindi ngendo ntizashoboye gufunguka.",
+    rw: "Amakuru y’izindi ngendo ntiyashoboye kuboneka.",
     fr: "Impossible de charger les autres départs.",
   },
   "Seats left": {
@@ -969,24 +969,24 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
     fr: "Voir",
   },
   "Dial-free push to your MTN line": {
-    en: "Dial-free push to your MTN line",
-    rw: "Ubutumwa bwo kwishyura kuri telefoni ya MTN",
-    fr: "Demande de paiement sur votre ligne MTN",
+    en: "MTN payment simulation",
+    rw: "Igerageza ryo kwishyura ukoresheje MTN",
+    fr: "Simulation de paiement MTN",
   },
   "Approve the prompt on your Airtel line": {
-    en: "Approve the prompt on your Airtel line",
-    rw: "Emeza ubutumwa kuri telefoni ya Airtel",
-    fr: "Validez la demande sur votre ligne Airtel",
+    en: "Airtel payment simulation",
+    rw: "Igerageza ryo kwishyura ukoresheje Airtel",
+    fr: "Simulation de paiement Airtel",
   },
   "Payment successful — your ticket is ready": {
     en: "Payment successful — your ticket is ready",
-    rw: "Ubwishyu bwakunze — itike yawe iriteguye",
+    rw: "Kwishyura byagenze neza — itike yawe iriteguye",
     fr: "Paiement réussi — votre billet est prêt",
   },
   "Payment failed, please try again": {
     en: "Payment failed, please try again",
-    rw: "Ubwishyu ntibwakunze, ongera ugerageze",
-    fr: "Paiement échoué, veuillez réessayer",
+    rw: "Kwishyura ntibyagenze neza, ongera ugerageze",
+    fr: "Le paiement a échoué, veuillez réessayer",
   },
   "Booking cancelled": {
     en: "Booking cancelled",
@@ -1000,7 +1000,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "Loading your booking and tickets…": {
     en: "Loading your booking and tickets…",
-    rw: "Turimo gufungura itike yawe…",
+    rw: "Turimo kuzana amakuru y’itike wafashe n’amatike yawe…",
     fr: "Chargement de votre réservation et de vos billets…",
   },
   "Booking unavailable": {
@@ -1010,13 +1010,13 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "We could not load this booking. It may have been removed or belongs to another account.": {
     en: "We could not load this booking. It may have been removed or belongs to another account.",
-    rw: "Iyi tike ntiyashoboye gufunguka. Ishobora kuba yarakuweho cyangwa ari iy'indi konti.",
+    rw: "Amakuru y’itike wafashe ntiyashoboye kuboneka. Ishobora kuba yarakuweho cyangwa ari iy’indi konti.",
     fr: "Impossible de charger cette réservation. Elle a peut-être été supprimée ou appartient à un autre compte.",
   },
   "Check your connection and make sure you are signed in to the booking's account.": {
     en: "Check your connection and make sure you are signed in to the booking's account.",
-    rw: "Reba murandasi kandi winjire muri konti yafashe itike.",
-    fr: "Vérifiez votre connexion et connectez-vous au compte de cette réservation.",
+    rw: "Reba ko ufite murandasi kandi winjire muri konti yafashe iyi tike.",
+    fr: "Vérifiez votre connexion et assurez-vous d’être connecté au compte utilisé pour cette réservation.",
   },
   "Amount due": {
     en: "Amount due",
@@ -1065,8 +1065,8 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "Mobile money is simulated in this demo — no real charge is made.": {
     en: "Mobile money is simulated in this demo — no real charge is made.",
-    rw: "Ubwishyu kuri telefoni ni igerageza — nta mafaranga nyayo akatwa.",
-    fr: "Le paiement mobile est simulé dans cette démonstration — aucun débit réel.",
+    rw: "Kwishyura ukoresheje telefoni hano ni igerageza gusa — nta mafaranga nyayo akatwa.",
+    fr: "Le paiement mobile est simulé ici : aucun montant réel n’est débité.",
   },
   "Confirming payment…": {
     en: "Confirming payment…",
@@ -1076,7 +1076,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   "Payment could not be confirmed. Check the booking status before trying another payment.": {
     en: "Payment could not be confirmed. Check the booking status before trying another payment.",
     rw: "Ubwishyu ntibwashoboye kwemezwa. Banza urebe uko itike ihagaze mbere yo kongera kwishyura.",
-    fr: "Le paiement n’a pas pu être confirmé. Vérifiez la réservation avant de réessayer de payer.",
+    fr: "Le paiement n’a pas pu être confirmé. Vérifiez le statut de la réservation avant de tenter un nouveau paiement.",
   },
   "Cancellation could not be confirmed. Refresh your booking to check its current status.": {
     en: "Cancellation could not be confirmed. Refresh your booking to check its current status.",
@@ -1119,73 +1119,73 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
     fr: "paiement mobile",
   },
   CONFIRMED: {
-    en: "CONFIRMED",
+    en: "Confirmed",
     rw: "Byemejwe",
     fr: "Confirmé",
   },
   PENDING: {
-    en: "PENDING",
+    en: "Pending",
     rw: "Bitegereje",
     fr: "En attente",
   },
   CANCELLED: {
-    en: "CANCELLED",
+    en: "Cancelled",
     rw: "Byahagaritswe",
     fr: "Annulé",
   },
   ACTIVE: {
-    en: "ACTIVE",
+    en: "Active",
     rw: "Irakora",
     fr: "Actif",
   },
   INACTIVE: {
-    en: "INACTIVE",
+    en: "Inactive",
     rw: "Ntikora",
     fr: "Inactif",
   },
   MAINTENANCE: {
-    en: "MAINTENANCE",
+    en: "Maintenance",
     rw: "Irasanwa",
     fr: "En maintenance",
   },
   SCHEDULED: {
-    en: "SCHEDULED",
+    en: "Scheduled",
     rw: "Biteganyijwe",
     fr: "Planifié",
   },
   BOARDING: {
-    en: "BOARDING",
+    en: "Boarding",
     rw: "Kwinjira muri bisi",
     fr: "Embarquement",
   },
   DEPARTED: {
-    en: "DEPARTED",
+    en: "Departed",
     rw: "Yahagurutse",
     fr: "Parti",
   },
   COMPLETED: {
-    en: "COMPLETED",
+    en: "Completed",
     rw: "Byarangiye",
     fr: "Terminé",
   },
   VALID: {
-    en: "VALID",
+    en: "Valid",
     rw: "Iremewe",
     fr: "Valide",
   },
   USED: {
-    en: "USED",
+    en: "Used",
     rw: "Yakoreshejwe",
     fr: "Utilisé",
   },
   SUCCESSFUL: {
-    en: "SUCCESSFUL",
-    rw: "Byakunze",
+    en: "Successful",
+    rw: "Byagenze neza",
     fr: "Réussi",
   },
   REFUNDED: {
-    en: "REFUNDED",
-    rw: "Yasubijwe",
+    en: "Refunded",
+    rw: "Amafaranga yasubijwe",
     fr: "Remboursé",
   },
   available: {
@@ -1219,14 +1219,14 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
     fr: "{count} sièges disponibles sur {capacity}",
   },
   bookingFor: {
-    en: "Booking for {count} passenger(s).",
-    rw: "Itike y’abagenzi {count}.",
-    fr: "Réservation pour {count} passager(s).",
+    en: "Passengers: {count}.",
+    rw: "Abagenzi: {count}.",
+    fr: "Passagers : {count}.",
   },
   seatMapFixed: {
-    en: "Seat map is fixed at {count} seats.",
-    rw: "Imiterere y’intebe ntihinduka: intebe {count}.",
-    fr: "Le plan reste fixé à {count} sièges.",
+    en: "The seat layout is fixed at {count} seats.",
+    rw: "Umubare w’intebe ntuhinduka: intebe {count}.",
+    fr: "Le plan des sièges est fixé à {count} places.",
   },
   seatsReserved: {
     en: "Seats reserved — {ref}",
@@ -1240,7 +1240,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   compareFares: {
     en: "Compare times and fares before you book.",
-    rw: "Gereranya ibihe n’ibiciro mbere yo gufata itike.",
+    rw: "Gereranya amasaha n’ibiciro mbere yo gufata itike.",
     fr: "Comparez les horaires et tarifs avant de réserver.",
   },
   paymentReceipt: {
@@ -1275,7 +1275,7 @@ export const SCREEN_TRANSLATIONS: Record<string, { en: string; rw: string; fr: s
   },
   "Ticket QR code — scan at boarding": {
     en: "Ticket QR code — scan at boarding",
-    rw: "Kode QR y’itike — isuzumwa igihe winjira muri bisi",
+    rw: "Kode QR y’itike — igomba gusikanwa igihe winjira muri bisi",
     fr: "Code QR du billet — à scanner à l’embarquement",
   },
 };
