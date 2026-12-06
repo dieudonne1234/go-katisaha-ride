@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.15"
+    PostgrestVersion: "14.18"
   }
   public: {
     Tables: {
@@ -26,6 +26,7 @@ export type Database = {
           name: string
           phone: string | null
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -60,6 +61,7 @@ export type Database = {
           entity_id: string | null
           id: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_id?: string | null
@@ -88,6 +90,7 @@ export type Database = {
           seat_label: string
           trip_id: number
         }
+        ComputedFields: never
         Insert: {
           booking_id: string
           id?: never
@@ -141,6 +144,7 @@ export type Database = {
           total_amount: number
           trip_id: number
         }
+        ComputedFields: never
         Insert: {
           agency_id: number
           booking_ref: string
@@ -194,6 +198,7 @@ export type Database = {
           row_index: number
           seat_label: string
         }
+        ComputedFields: never
         Insert: {
           bus_id: number
           col_index: number
@@ -229,6 +234,7 @@ export type Database = {
           seat_capacity: number
           status: Database["public"]["Enums"]["bus_status"]
         }
+        ComputedFields: never
         Insert: {
           agency_id: number
           bus_number: string
@@ -269,6 +275,7 @@ export type Database = {
           title: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -300,6 +307,7 @@ export type Database = {
           reference: string
           status: Database["public"]["Enums"]["payment_status"]
         }
+        ComputedFields: never
         Insert: {
           amount: number
           booking_id: string
@@ -339,6 +347,7 @@ export type Database = {
           is_active: boolean
           phone: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -368,6 +377,7 @@ export type Database = {
           is_active: boolean
           origin_station_id: number
         }
+        ComputedFields: never
         Insert: {
           agency_id: number
           created_at?: string
@@ -421,6 +431,7 @@ export type Database = {
           is_active: boolean
           name: string
         }
+        ComputedFields: never
         Insert: {
           city: string
           code: string
@@ -449,6 +460,7 @@ export type Database = {
           ticket_code: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           booking_id: string
           created_at?: string
@@ -490,6 +502,7 @@ export type Database = {
           status: Database["public"]["Enums"]["trip_status"]
           travel_date: string
         }
+        ComputedFields: never
         Insert: {
           agency_id: number
           arrival_time: string
@@ -546,6 +559,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           agency_id?: number | null
           created_at?: string
@@ -613,7 +627,7 @@ export type Database = {
         }
         Returns: boolean
       }
-      my_agency_id: { Args: never; Returns: number }
+      my_agency_id: { Args: Record<PropertyKey, never>; Returns: number }
       pay_booking: {
         Args: { _booking_id: string; _method: string }
         Returns: {
