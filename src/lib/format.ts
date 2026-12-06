@@ -49,7 +49,8 @@ export function todayISO(): string {
 export function durationLabel(minutes: number, lang = "en"): string {
   const h = Math.floor(minutes / 60);
   const m = minutes % 60;
-  if (lang === "rw") return m === 0 ? `amasaha ${h}` : `amasaha ${h}, iminota ${m}`;
-  if (lang === "fr") return m === 0 ? `${h} h` : `${h} h ${m} min`;
+  if (lang === "rw")
+    return h === 0 ? `iminota ${m}` : m === 0 ? `amasaha ${h}` : `amasaha ${h}, iminota ${m}`;
+  if (lang === "fr") return h === 0 ? `${m} min` : m === 0 ? `${h} h` : `${h} h ${m} min`;
   return m === 0 ? `${h}h` : `${h}h ${m}m`;
 }

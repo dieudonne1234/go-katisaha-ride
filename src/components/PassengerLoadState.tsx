@@ -3,7 +3,6 @@ import { AlertCircle, LoaderCircle, RefreshCw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function PassengerLoading({ label }: { label: string }) {
-  const { tr } = useI18n();
   return (
     <div role="status" className="flex items-center gap-2 py-4 text-sm text-muted-foreground">
       <LoaderCircle className="size-4 animate-spin motion-reduce:animate-none" />
@@ -21,7 +20,7 @@ export function PassengerError({
   retry: () => void;
   retrying?: boolean;
 }) {
-  const { tr, lang } = useI18n();
+  const { tr } = useI18n();
   return (
     <div role="alert" className="space-y-3 border-l-2 border-destructive p-4">
       <p className="flex items-start gap-2 text-sm text-destructive">
